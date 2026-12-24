@@ -1,0 +1,4 @@
+useDynLib(ThreshGen, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+importFrom(stats, cor, lm, lm.fit, coef, dlnorm, dnorm, plogis, pnorm, quantile, rnorm, runif, sd, uniroot, var, ave, rbinom, median)
+exportPattern("^[[:alpha:]]+")

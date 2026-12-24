@@ -1,0 +1,6 @@
+^analysis$
+^LICENSE\.md$
+^CITATION\.cff$
+^\.git
+^\.DS_Store$
+^development$

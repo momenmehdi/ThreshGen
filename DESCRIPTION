@@ -1,0 +1,13 @@
+Package: ThreshGen
+Type: Package
+Title: Genomic Models for Zero-Inflated Traits
+Version: 1.0.0
+Authors@R: person("Mehdi", "Momen", email = "207287530+momenmehdi@users.noreply.github.com", role = c("aut", "cre", "cph"))
+Description: Gibbs samplers for the linear, threshold, hurdle (probit or logit)
+    and Tobit genomic animal models, in the eigenvectors of the genomic
+    relationship matrix, with the functions that evaluate their predictions.
+License: GPL-3
+URL: https://github.com/momenmehdi/ThreshGen
+Encoding: UTF-8
+Imports: Rcpp, BayesLogit, coda, stats
+LinkingTo: Rcpp, RcppArmadillo

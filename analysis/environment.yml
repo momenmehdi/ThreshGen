@@ -1,0 +1,18 @@
+# R, Beagle and compilers for the analysis. Works on systems as old as CentOS 7
+# (glibc 2.17). AlphaSimR and ThreshGen are added by "bash submit.sh setup".
+name: threshgen
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base=4.4.3
+  - r-r6
+  - r-bh
+  - r-bayeslogit=2.4
+  - r-rcpp
+  - r-rcpparmadillo
+  - r-coda
+  - r-readxl
+  - r-ggplot2
+  - gxx_linux-64
+  - sysroot_linux-64=2.17
+  - libblas=*=*openblas
+  - beagle=5.5_27Feb25.75f

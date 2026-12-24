@@ -1,0 +1,19 @@
+Check A, 22 December 2026. Synthetic genotypes, 1,200 birds, 960 for training, 240 for validation.
+Old code: Run 2, 8,000 iterations. New code: 12,000 iterations. One thread each.
+
+Correlation between old and new predictions for the validation birds
+Scenario                     Linear   Threshold  Hurdle (old logit, new probit)
+h2 0.30, 31% zeros           0.9998   0.9998     0.9986
+h2 0.30, 71% zeros           0.9998   0.9996     0.9994
+h2 0.10, 30% zeros           0.9997   0.9997     0.9957
+
+Seconds per training set
+Old: linear 300-323, threshold 315-344, hurdle 1,063-1,165 (total about 1,690-1,830)
+New: all six models, 29-34
+
+Effective sample size of 10,000 kept iterations, before and after the improved updates
+Threshold model, genetic variance   69, 80, 196   ->  245, 123, 266
+Threshold model, thresholds         8 to 47       ->  290 to 1,071
+Hurdle model, occurrence variance   99, 70, 117   ->  141, 126, 201
+The "before" column uses the same updates for these parameters as the Run 2 code
+(for the hurdle model, with a probit instead of a logit link).

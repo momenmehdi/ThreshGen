@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: "ThreshGen: Genomic Models for Zero-Inflated Traits"
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: https://github.com/momenmehdi/ThreshGen
+authors:
+  - family-names: Momen
+    given-names: Mehdi
+    affiliation: Department of Poultry Science, Auburn University

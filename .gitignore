@@ -1,0 +1,12 @@
+*.o
+*.so
+*.dll
+.Rhistory
+.RData
+.DS_Store
+*.Rcheck/
+*.tar.gz
+analysis/data/*
+!analysis/data/README.txt
+analysis/results*/
+analysis/logs/
